@@ -4,5 +4,5 @@ import react from "@vitejs/plugin-react";
 
 export default defineConfig({
   plugins: [react()],
-  base: "/fragrance-by-ali-aziz/"
+  base: "/fragrance-by-ali-azize/"
 });
