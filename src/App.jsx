@@ -1,13 +1,14 @@
 
 import React, { useState } from "react";
+
 import {
   Search,
   ShoppingBag,
   Menu,
   X,
   ChevronLeft,
-  Instagram,
-  Facebook,
+  Camera,
+  Users,
   Sparkles,
   Crown
 } from "lucide-react";
@@ -87,7 +88,6 @@ export default function App() {
   return (
     <div className="store" dir={isArabic ? "rtl" : "ltr"}>
 
-      {/* Top announcement */}
       <div className="announcement">
         <Sparkles size={14} />
         <span>
@@ -97,7 +97,6 @@ export default function App() {
         </span>
       </div>
 
-      {/* Header */}
       <header className="header">
 
         <button
@@ -154,8 +153,8 @@ export default function App() {
         </div>
       )}
 
-      {/* Hero */}
       <main>
+
         <section className="hero" id="home">
 
           <div className="hero-overlay"></div>
@@ -189,7 +188,6 @@ export default function App() {
 
         </section>
 
-        {/* Categories */}
         <section className="section categories-section" id="categories">
 
           <div className="section-heading">
@@ -227,7 +225,6 @@ export default function App() {
 
         </section>
 
-        {/* Featured */}
         <section className="section featured-section" id="featured">
 
           <div className="section-heading">
@@ -238,11 +235,13 @@ export default function App() {
 
           <div className="empty-products">
             <ShoppingBag size={38} />
+
             <h3>
               {isArabic
                 ? "قريباً ستكتشف مجموعتنا"
                 : "Notre collection arrive bientôt"}
             </h3>
+
             <p>
               {isArabic
                 ? "نعمل على تجهيز أرقى العطور من أجلك"
@@ -252,7 +251,6 @@ export default function App() {
 
         </section>
 
-        {/* Brand statement */}
         <section className="brand-section">
           <span className="brand-symbol">✦</span>
           <h2>FRAGRANCE BY ALI AZIZ</h2>
@@ -261,7 +259,6 @@ export default function App() {
 
       </main>
 
-      {/* Footer */}
       <footer className="footer">
 
         <div className="footer-brand">
@@ -276,8 +273,8 @@ export default function App() {
         </p>
 
         <div className="social-links">
-          <a href="#" aria-label="Instagram"><Instagram /></a>
-          <a href="#" aria-label="Facebook"><Facebook /></a>
+          <a href="#" aria-label="Instagram"><Camera /></a>
+          <a href="#" aria-label="Facebook"><Users /></a>
         </div>
 
         <div className="copyright">
